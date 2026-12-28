@@ -1,3 +1,5 @@
+Português (Brasil): `Leia este README em português <README.pt-BR.md>`_
+
 This is Python version 3.16.0 alpha 3+dev
 =========================================
 
